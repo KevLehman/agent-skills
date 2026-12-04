@@ -4,6 +4,10 @@ Skills for Claude Code (or any agent harness that reads `SKILL.md` files). Insta
 
 ## Skills
 
+### [audit-agent-guidance](audit-agent-guidance/SKILL.md)
+
+Checks repository instructions against the code and CI, identifies duplicated or stale guidance, and explains how to test whether a proposed replacement helps on real tasks.
+
 ### [filling-jira-tickets](filling-jira-tickets/SKILL.md)
 
 Creates CORE Jira tickets and fills existing ones. Sets priority from the team's priority table, then fills the version and root-cause fields. For bugs and regressions it traces the introducing commit and PR, takes Root Cause from that PR (or "Since creation"), and takes Defect from from the first release containing it. It targets Fix versions from the PR's base branch. On existing tickets it only fills empty fields.
