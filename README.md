@@ -2,6 +2,8 @@
 
 Skills for Claude Code (or any agent harness that reads `SKILL.md` files). Install by copying a skill's folder into `~/.claude/skills/`.
 
+Browse the [skills marketplace](https://kevinaleman.com/skills/) to see what each skill does and when to use it.
+
 ## Skills
 
 ### [audit-agent-guidance](audit-agent-guidance/SKILL.md)
@@ -15,6 +17,10 @@ Creates CORE Jira tickets and fills existing ones. Sets priority from the team's
 ### [managing-github-prs](managing-github-prs/SKILL.md)
 
 Recipes for routine pull request work with the `gh` CLI. It covers moving your checkout onto a PR's branch without losing uncommitted work, and reading a PR's complete diff even when an output-compressing hook or the harness truncates it. It also covers listing unresolved review threads, then replying to and resolving them through GraphQL, as well as verifying a branch before it ships (build, typecheck, scoped lint, tests), picking the PR title prefix and deciding whether it needs a changeset, opening draft and stacked PRs, rebasing a stacked branch with `--onto` after its base is rewritten, and watching CI in the background. Each recipe lists the trap that tends to go wrong with it.
+
+### [publish-devto](publish-devto/SKILL.md)
+
+Publish or update an article on DEV Community, or prepare a draft for review. Read how I use it to cross-post from my blog in [English](https://kevinaleman.com/cross-posting-to-dev-with-an-agent-skill/) or [Spanish](https://kevinaleman.com/cross-posting-to-dev-with-an-agent-skill/?lang=es).
 
 ### [reviewing-code](reviewing-code/SKILL.md)
 
