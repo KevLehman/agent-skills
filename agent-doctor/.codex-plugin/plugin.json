@@ -1,0 +1,9 @@
+{
+  "name": "agent-doctor",
+  "version": "1.0.0",
+  "description": "Check Codex skills, plugins, MCP connections, hook trust and required tools without changing the setup.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

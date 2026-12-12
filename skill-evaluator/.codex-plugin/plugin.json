@@ -1,0 +1,9 @@
+{
+  "name": "skill-evaluator",
+  "version": "1.0.0",
+  "description": "Compare skill activation, task outcomes, tool calls and token use against a controlled baseline.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

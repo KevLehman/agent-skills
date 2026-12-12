@@ -1,0 +1,9 @@
+{
+  "name": "session-handoff",
+  "version": "1.0.0",
+  "description": "Prepare a short continuation note with the current goal, decisions, changes, verification and next step.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

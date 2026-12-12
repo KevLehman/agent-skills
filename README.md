@@ -21,6 +21,10 @@ Replace `review-data-screens` with any skill name below. The marketplace also in
 
 Adapt a screen across widths and input methods while preserving the task, reading order, and access to details.
 
+### [agent-doctor](agent-doctor/SKILL.md)
+
+Check Codex skills, plugins, MCP connections, hook trust and required tools without changing the setup.
+
 ### [audit-agent-guidance](audit-agent-guidance/SKILL.md)
 
 Checks repository instructions against the code and CI, identifies duplicated or stale guidance, and explains how to test whether a proposed replacement helps on real tasks.
@@ -85,9 +89,17 @@ Isolate an authorized release, run the relevant checks and verify the deployed r
 
 Guides focused security reviews and full codebase audits, with attack-class references and validators for audit findings and coverage.
 
+### [session-handoff](session-handoff/SKILL.md)
+
+Prepare a short continuation note with the current goal, decisions, changes, verification and next step.
+
 ### [simplify-flow](simplify-flow/SKILL.md)
 
 Remove repeated decisions and unnecessary steps from a user journey while preserving meaningful safeguards and recovery.
+
+### [skill-evaluator](skill-evaluator/SKILL.md)
+
+Compare skill activation, task outcomes, tool calls and token use against a controlled baseline.
 
 ### [teach-me](teach-me/SKILL.md)
 
