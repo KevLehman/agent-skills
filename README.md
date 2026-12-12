@@ -2,6 +2,8 @@
 
 Skills for Claude Code (or any agent harness that reads `SKILL.md` files). Install by copying a skill's folder into `~/.claude/skills/`.
 
+Browse the [skills marketplace](https://kevinaleman.com/skills/) to see what each skill does and when to use it.
+
 ## Skills
 
 ### [adapt-layout](adapt-layout/SKILL.md)
@@ -43,6 +45,10 @@ Trace a live symptom across deployments, request logs and scoped read-only data 
 ### [project-memory](project-memory/SKILL.md)
 
 Record and reconcile durable project decisions, their rationale and the evidence behind them.
+
+### [publish-devto](publish-devto/SKILL.md)
+
+Publish or update an article on DEV Community, or prepare a draft for review. Read how I use it to cross-post from my blog in [English](https://kevinaleman.com/cross-posting-to-dev-with-an-agent-skill/) or [Spanish](https://kevinaleman.com/cross-posting-to-dev-with-an-agent-skill/?lang=es).
 
 ### [review-data-screens](review-data-screens/SKILL.md)
 
