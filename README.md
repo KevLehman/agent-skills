@@ -4,17 +4,37 @@ Skills for Claude Code (or any agent harness that reads `SKILL.md` files). Insta
 
 ## Skills
 
+### [adapt-layout](adapt-layout/SKILL.md)
+
+Adapt a screen across widths and input methods while preserving the task, reading order, and access to details.
+
 ### [audit-agent-guidance](audit-agent-guidance/SKILL.md)
 
 Checks repository instructions against the code and CI, identifies duplicated or stale guidance, and explains how to test whether a proposed replacement helps on real tasks.
+
+### [clarify-ui-copy](clarify-ui-copy/SKILL.md)
+
+Rewrite labels, errors, and confirmations to explain the action, its outcome, and the next supported step.
+
+### [design-first-use](design-first-use/SKILL.md)
+
+Guide a new visitor from an empty screen to a useful result, distinguishing first use from a failed load or empty search.
 
 ### [filling-jira-tickets](filling-jira-tickets/SKILL.md)
 
 Creates CORE Jira tickets and fills existing ones. Sets priority from the team's priority table, then fills the version and root-cause fields. For bugs and regressions it traces the introducing commit and PR, takes Root Cause from that PR (or "Since creation"), and takes Defect from from the first release containing it. It targets Fix versions from the PR's base branch. On existing tickets it only fills empty fields.
 
+### [harden-screen](harden-screen/SKILL.md)
+
+Review or fix misleading states when responses are slow, operations partially succeed, or data takes an unexpected shape.
+
 ### [managing-github-prs](managing-github-prs/SKILL.md)
 
 Recipes for routine pull request work with the `gh` CLI. It covers moving your checkout onto a PR's branch without losing uncommitted work, and reading a PR's complete diff even when an output-compressing hook or the harness truncates it. It also covers listing unresolved review threads, then replying to and resolving them through GraphQL, as well as verifying a branch before it ships (build, typecheck, scoped lint, tests), picking the PR title prefix and deciding whether it needs a changeset, opening draft and stacked PRs, rebasing a stacked branch with `--onto` after its base is rewritten, and watching CI in the background. Each recipe lists the trap that tends to go wrong with it.
+
+### [polish-screen](polish-screen/SKILL.md)
+
+Refine a screen’s hierarchy, typography, and visual emphasis around the decision a visitor needs to make.
 
 ### [production-diagnosis](production-diagnosis/SKILL.md)
 
@@ -47,6 +67,10 @@ Isolate an authorized release, run the relevant checks and verify the deployed r
 ### [security-audit](security-audit/SKILL.md)
 
 Guides focused security reviews and full codebase audits, with attack-class references and validators for audit findings and coverage.
+
+### [simplify-flow](simplify-flow/SKILL.md)
+
+Remove repeated decisions and unnecessary steps from a user journey while preserving meaningful safeguards and recovery.
 
 ### [teach-me](teach-me/SKILL.md)
 
