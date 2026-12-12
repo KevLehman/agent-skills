@@ -1,0 +1,9 @@
+{
+  "name": "safe-deploy",
+  "version": "1.0.0",
+  "description": "Run the relevant checks, deploy an authorized change, and verify which revision reached the target environment.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

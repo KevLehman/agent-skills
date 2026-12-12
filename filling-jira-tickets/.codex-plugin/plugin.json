@@ -1,0 +1,9 @@
+{
+  "name": "filling-jira-tickets",
+  "version": "1.0.0",
+  "description": "Create and fill CORE Jira tickets, including priority, fix versions, and bug root causes.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

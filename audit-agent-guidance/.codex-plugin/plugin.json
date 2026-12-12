@@ -1,0 +1,9 @@
+{
+  "name": "audit-agent-guidance",
+  "version": "1.0.0",
+  "description": "Check AGENTS.md, CLAUDE.md, and other agent instructions for outdated advice, duplicate rules, and checks that belong in CI.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

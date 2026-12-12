@@ -1,0 +1,9 @@
+{
+  "name": "translate-article",
+  "version": "1.0.0",
+  "description": "Translate articles while preserving the author’s voice, intent, and technical accuracy.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "design-first-use",
+  "version": "1.0.0",
+  "description": "Guide new users from an empty screen to their first useful result. Show different messages for failed loads and searches with no matches.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

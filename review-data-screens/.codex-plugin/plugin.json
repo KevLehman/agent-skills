@@ -1,0 +1,9 @@
+{
+  "name": "review-data-screens",
+  "version": "1.0.0",
+  "description": "Follow a filter to an individual record and back. Check for lost selections, misleading totals, and missing values shown as zero.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

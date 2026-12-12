@@ -1,0 +1,9 @@
+{
+  "name": "simplify-flow",
+  "version": "1.0.0",
+  "description": "Remove redundant steps and repeated decisions while keeping safeguards and ways to recover from mistakes.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

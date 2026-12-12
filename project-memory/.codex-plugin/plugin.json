@@ -1,0 +1,9 @@
+{
+  "name": "project-memory",
+  "version": "1.0.0",
+  "description": "Record project decisions and their rationale, look up past choices, and resolve conflicting notes across sessions.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

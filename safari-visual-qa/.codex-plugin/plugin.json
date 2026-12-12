@@ -1,0 +1,9 @@
+{
+  "name": "safari-visual-qa",
+  "version": "1.0.0",
+  "description": "Test a flow in Safari Technology Preview at desktop and mobile widths. Capture screenshots and steps to reproduce layout issues.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "publish-devto",
+  "version": "1.0.0",
+  "description": "Publish or update articles on DEV Community, or prepare a draft. Requires a DEV API key.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

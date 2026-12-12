@@ -1,0 +1,9 @@
+{
+  "name": "reviewing-code",
+  "version": "1.0.0",
+  "description": "Review a pull request, branch, or diff for correctness and common code quality issues.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "harden-screen",
+  "version": "1.0.0",
+  "description": "Check how a screen handles slow responses, partial success, repeated clicks, and unexpected data.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

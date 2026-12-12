@@ -1,0 +1,9 @@
+{
+  "name": "managing-github-prs",
+  "version": "1.0.0",
+  "description": "Work with GitHub pull requests using the gh CLI: check out branches, review diffs, handle review threads, manage stacked PRs, and watch CI.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

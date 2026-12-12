@@ -1,0 +1,9 @@
+{
+  "name": "adapt-layout",
+  "version": "1.0.0",
+  "description": "Adapt a screen to different widths and input methods while keeping key actions and details within reach.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

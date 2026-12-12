@@ -4,6 +4,17 @@ Skills for Claude Code (or any agent harness that reads `SKILL.md` files). Insta
 
 Browse the [skills marketplace](https://kevinaleman.com/skills/) to see what each skill does and when to use it.
 
+## Codex
+
+Add the marketplace once, then install the skills you want. For example, to review dashboards and reports, run
+
+```sh
+codex plugin marketplace add KevLehman/agent-skills
+codex plugin add review-data-screens@kevinaleman
+```
+
+Replace `review-data-screens` with any skill name below. The marketplace also includes [Memory Tinder](https://github.com/KevLehman/memory-tinder).
+
 ## Skills
 
 ### [adapt-layout](adapt-layout/SKILL.md)

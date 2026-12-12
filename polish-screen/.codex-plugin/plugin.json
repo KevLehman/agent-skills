@@ -1,0 +1,9 @@
+{
+  "name": "polish-screen",
+  "version": "1.0.0",
+  "description": "Refine typography, reading order, and visual emphasis so users can spot the information they need.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

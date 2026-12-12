@@ -1,0 +1,9 @@
+{
+  "name": "security-audit",
+  "version": "1.0.0",
+  "description": "Review code for security vulnerabilities or run a full codebase security audit.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

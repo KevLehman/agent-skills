@@ -1,0 +1,9 @@
+{
+  "name": "production-diagnosis",
+  "version": "1.0.0",
+  "description": "Investigate a production issue using deployment history, request logs, and read-only data checks.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}

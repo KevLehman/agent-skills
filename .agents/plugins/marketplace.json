@@ -1,0 +1,260 @@
+{
+  "name": "kevinaleman",
+  "interface": {
+    "displayName": "Kevin Aleman"
+  },
+  "plugins": [
+    {
+      "name": "adapt-layout",
+      "source": {
+        "source": "local",
+        "path": "./adapt-layout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "clarify-ui-copy",
+      "source": {
+        "source": "local",
+        "path": "./clarify-ui-copy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "design-first-use",
+      "source": {
+        "source": "local",
+        "path": "./design-first-use"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "harden-screen",
+      "source": {
+        "source": "local",
+        "path": "./harden-screen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "polish-screen",
+      "source": {
+        "source": "local",
+        "path": "./polish-screen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "simplify-flow",
+      "source": {
+        "source": "local",
+        "path": "./simplify-flow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "production-diagnosis",
+      "source": {
+        "source": "local",
+        "path": "./production-diagnosis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "project-memory",
+      "source": {
+        "source": "local",
+        "path": "./project-memory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "review-data-screens",
+      "source": {
+        "source": "local",
+        "path": "./review-data-screens"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "safari-visual-qa",
+      "source": {
+        "source": "local",
+        "path": "./safari-visual-qa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "safe-deploy",
+      "source": {
+        "source": "local",
+        "path": "./safe-deploy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "audit-agent-guidance",
+      "source": {
+        "source": "local",
+        "path": "./audit-agent-guidance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "filling-jira-tickets",
+      "source": {
+        "source": "local",
+        "path": "./filling-jira-tickets"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "publish-devto",
+      "source": {
+        "source": "local",
+        "path": "./publish-devto"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "managing-github-prs",
+      "source": {
+        "source": "local",
+        "path": "./managing-github-prs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "reviewing-code",
+      "source": {
+        "source": "local",
+        "path": "./reviewing-code"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "root-cause-analysis",
+      "source": {
+        "source": "local",
+        "path": "./root-cause-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "security-audit",
+      "source": {
+        "source": "local",
+        "path": "./security-audit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "teach-me",
+      "source": {
+        "source": "local",
+        "path": "./teach-me"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "translate-article",
+      "source": {
+        "source": "local",
+        "path": "./translate-article"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "memory-tinder",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/KevLehman/memory-tinder.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

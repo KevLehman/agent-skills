@@ -1,0 +1,9 @@
+{
+  "name": "clarify-ui-copy",
+  "version": "1.0.0",
+  "description": "Rewrite labels, hints, errors, and confirmations so users know what happened and what to do next.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}
