@@ -16,6 +16,14 @@ Creates CORE Jira tickets and fills existing ones. Sets priority from the team's
 
 Recipes for routine pull request work with the `gh` CLI. It covers moving your checkout onto a PR's branch without losing uncommitted work, and reading a PR's complete diff even when an output-compressing hook or the harness truncates it. It also covers listing unresolved review threads, then replying to and resolving them through GraphQL, as well as verifying a branch before it ships (build, typecheck, scoped lint, tests), picking the PR title prefix and deciding whether it needs a changeset, opening draft and stacked PRs, rebasing a stacked branch with `--onto` after its base is rewritten, and watching CI in the background. Each recipe lists the trap that tends to go wrong with it.
 
+### [production-diagnosis](production-diagnosis/SKILL.md)
+
+Trace a live symptom across deployments, request logs and scoped read-only data checks.
+
+### [project-memory](project-memory/SKILL.md)
+
+Record and reconcile durable project decisions, their rationale and the evidence behind them.
+
 ### [review-data-screens](review-data-screens/SKILL.md)
 
 Review a dashboard or report by following a filter to an exact value and back. Covers missing data, zero totals, retry behavior, and keyboard access with the existing UI. Adapted from the [UI UX Pro Max design guidance](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f/.claude/skills/ui-ux-pro-max/references).
@@ -27,6 +35,14 @@ Reviews a PR, branch, or local diff in two passes: the built-in `code-review` sk
 ### [root-cause-analysis](root-cause-analysis/SKILL.md)
 
 Runs a 5-whys root cause analysis when you ask for the "root cause" of a bug, incident, or failure. Instead of stopping at the first plausible technical cause, it produces an explicit why-chain — each link labeled VERIFIED (with cited evidence) or ASSUMED (with the concrete check to run) — and keeps digging until it reaches a process or design gap that, if fixed, prevents the whole class of failure. Ends with a root-level fix, a symptom-level mitigation, and a confidence summary.
+
+### [safari-visual-qa](safari-visual-qa/SKILL.md)
+
+Check a user flow in Safari Technology Preview at desktop and phone widths and capture reproducible visual evidence.
+
+### [safe-deploy](safe-deploy/SKILL.md)
+
+Isolate an authorized release, run the relevant checks and verify the deployed revision and behavior.
 
 ### [security-audit](security-audit/SKILL.md)
 
