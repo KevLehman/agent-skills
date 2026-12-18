@@ -73,6 +73,10 @@ Review a dashboard or report by following a filter to an exact value and back. C
 
 Reviews a PR, branch, or local diff in two passes: the built-in `code-review` skill for correctness bugs, then a house checklist for what it doesn't catch — redundant endpoints, reinvented helpers, single-caller abstractions, queries or validation in the wrong layer, double awaits, narrating comments, tautological tests, out-of-scope hunks, and migrations in non-major releases. Every finding is confirmed against the code before it is reported.
 
+### [rocketchat-uikit-message](rocketchat-uikit-message/SKILL.md)
+
+Turns a report, status update or incident write-up into a Rocket.Chat message built from UIKit blocks (tags, cards, sortable tables, charts, plans, collapsible sections) and sends it to a room or DM on any Rocket.Chat server with a personal access token. It previews to your own DM first, and its block guide lists the limits and the rendering gotchas found by sending and looking.
+
 ### [root-cause-analysis](root-cause-analysis/SKILL.md)
 
 Runs a 5-whys root cause analysis when you ask for the "root cause" of a bug, incident, or failure. Instead of stopping at the first plausible technical cause, it produces an explicit why-chain — each link labeled VERIFIED (with cited evidence) or ASSUMED (with the concrete check to run) — and keeps digging until it reaches a process or design gap that, if fixed, prevents the whole class of failure. Ends with a root-level fix, a symptom-level mitigation, and a confidence summary.

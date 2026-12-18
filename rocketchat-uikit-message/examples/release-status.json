@@ -1,0 +1,310 @@
+[
+	{
+		"type": "header",
+		"text": {
+			"type": "plain_text",
+			"text": "Release 4.2.0: go / no-go"
+		}
+	},
+	{
+		"type": "rich_text",
+		"elements": [
+			{
+				"type": "rich_text_section",
+				"elements": [
+					{
+						"type": "tag",
+						"text": "Release",
+						"color": "blue"
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "tag",
+						"text": "2 blockers",
+						"color": "red"
+					},
+					{
+						"type": "text",
+						"text": " "
+					},
+					{
+						"type": "tag",
+						"text": "QA 92%",
+						"color": "green"
+					}
+				]
+			}
+		]
+	},
+	{
+		"type": "alert",
+		"level": "warning",
+		"text": {
+			"type": "plain_text",
+			"text": "No-go until the two blockers below are merged. Everything else is green."
+		}
+	},
+	{
+		"type": "layout",
+		"label": "Summary",
+		"is_label_visible": true,
+		"rows": [
+			{
+				"items": [
+					{
+						"width": "standard",
+						"block": {
+							"type": "card",
+							"title": {
+								"type": "plain_text",
+								"text": "Blockers"
+							},
+							"body": {
+								"type": "mrkdwn",
+								"text": "*2* open, both with fixes in review."
+							},
+							"subtext": {
+								"type": "plain_text",
+								"text": "Owner: backend"
+							}
+						}
+					},
+					{
+						"width": "standard",
+						"block": {
+							"type": "card",
+							"title": {
+								"type": "plain_text",
+								"text": "Regression suite"
+							},
+							"body": {
+								"type": "mrkdwn",
+								"text": "*412* of *448* passing."
+							},
+							"subtext": {
+								"type": "plain_text",
+								"text": "36 known flakes"
+							}
+						}
+					},
+					{
+						"width": "standard",
+						"block": {
+							"type": "card",
+							"title": {
+								"type": "plain_text",
+								"text": "Target date"
+							},
+							"body": {
+								"type": "mrkdwn",
+								"text": "Thursday, if blockers merge by Wednesday."
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	{
+		"type": "data_table",
+		"caption": "Open blockers",
+		"rows": [
+			[
+				{
+					"type": "raw_text",
+					"text": "Issue"
+				},
+				{
+					"type": "raw_text",
+					"text": "Area"
+				},
+				{
+					"type": "raw_text",
+					"text": "Days open"
+				}
+			],
+			[
+				{
+					"type": "raw_text",
+					"text": "Login loop on SSO"
+				},
+				{
+					"type": "raw_text",
+					"text": "Auth"
+				},
+				{
+					"type": "raw_number",
+					"value": 3
+				}
+			],
+			[
+				{
+					"type": "raw_text",
+					"text": "Upload fails over 2 GB"
+				},
+				{
+					"type": "raw_text",
+					"text": "Files"
+				},
+				{
+					"type": "raw_number",
+					"value": 1
+				}
+			]
+		]
+	},
+	{
+		"type": "data_visualization",
+		"title": "Test results by suite",
+		"chart": {
+			"type": "bar",
+			"series": [
+				{
+					"name": "Passing",
+					"data": [
+						{
+							"label": "API",
+							"value": 180
+						},
+						{
+							"label": "UI",
+							"value": 150
+						},
+						{
+							"label": "Unit",
+							"value": 82
+						}
+					]
+				},
+				{
+					"name": "Failing",
+					"data": [
+						{
+							"label": "API",
+							"value": 6
+						},
+						{
+							"label": "UI",
+							"value": 28
+						},
+						{
+							"label": "Unit",
+							"value": 2
+						}
+					]
+				}
+			],
+			"axis_config": {
+				"categories": [
+					"API",
+					"UI",
+					"Unit"
+				],
+				"y_label": "Tests"
+			}
+		}
+	},
+	{
+		"type": "container",
+		"title": {
+			"type": "plain_text",
+			"text": "How we got here"
+		},
+		"is_collapsible": true,
+		"width": "full",
+		"child_blocks": [
+			{
+				"type": "rich_text",
+				"elements": [
+					{
+						"type": "rich_text_list",
+						"style": "bullet",
+						"elements": [
+							{
+								"type": "rich_text_section",
+								"elements": [
+									{
+										"type": "text",
+										"text": "• "
+									},
+									{
+										"type": "text",
+										"text": "Code freeze "
+									},
+									{
+										"type": "text",
+										"text": "Monday",
+										"style": {
+											"bold": true
+										}
+									},
+									{
+										"type": "text",
+										"text": "."
+									}
+								]
+							},
+							{
+								"type": "rich_text_section",
+								"elements": [
+									{
+										"type": "text",
+										"text": "• "
+									},
+									{
+										"type": "text",
+										"text": "Both blockers found in the "
+									},
+									{
+										"type": "text",
+										"text": "rc.2",
+										"style": {
+											"code": true
+										}
+									},
+									{
+										"type": "text",
+										"text": " smoke test."
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"type": "plan",
+		"title": "Before go",
+		"tasks": [
+			{
+				"task_id": "sso",
+				"title": "Merge the SSO fix",
+				"status": "in_progress"
+			},
+			{
+				"task_id": "upload",
+				"title": "Merge the upload fix",
+				"status": "pending"
+			},
+			{
+				"task_id": "rc3",
+				"title": "Cut rc.3 and rerun the smoke test",
+				"status": "pending"
+			}
+		]
+	},
+	{
+		"type": "context",
+		"elements": [
+			{
+				"type": "mrkdwn",
+				"text": "Updated every morning until release."
+			}
+		]
+	}
+]

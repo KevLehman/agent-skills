@@ -1,0 +1,9 @@
+{
+  "name": "rocketchat-uikit-message",
+  "version": "1.0.0",
+  "description": "Build rich Rocket.Chat messages from UIKit blocks (cards, tables, charts, plans) and send them to a room or DM on any server through the REST API. Requires a personal access token.",
+  "author": {
+    "name": "Kevin Aleman"
+  },
+  "skills": "./."
+}
