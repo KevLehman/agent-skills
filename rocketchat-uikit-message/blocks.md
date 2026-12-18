@@ -71,6 +71,8 @@ Breaking one either gets the whole message rejected (`Invalid blocks: <path> ...
 
 ## Gotchas found by rendering
 
+![Link buttons, section fields, and a markdown block whose lists and quote lost their markers](images/gotchas.png)
+
 - **Lists lose their markers.** In a `markdown` block, `- item` and `1. item` render as plain lines, and `rich_text_list` draws no bullets or numbers either. Put the marker in the text: a `text` element `"• "` or a bold `"1. "` before each item. In `markdown`, separate items with a blank line and start each with `**1.**`.
 - **Quotes lose their bar** in `markdown` (`> text` is only indented). Use a `callout` or `alert` to set text apart.
 - **A plain URL in `context` or `markdown` becomes a link**, including bare hostnames. Wrap it in backticks to keep it text.

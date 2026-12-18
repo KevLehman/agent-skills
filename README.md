@@ -77,6 +77,8 @@ Reviews a PR, branch, or local diff in two passes: the built-in `code-review` sk
 
 Turns a report, status update or incident write-up into a Rocket.Chat message built from UIKit blocks (tags, cards, sortable tables, charts, plans, collapsible sections) and sends it to a room or DM on any Rocket.Chat server with a personal access token. It previews to your own DM first, and its block guide lists the limits and the rendering gotchas found by sending and looking.
 
+![A release status message built with the skill](rocketchat-uikit-message/images/release-status.png)
+
 ### [root-cause-analysis](root-cause-analysis/SKILL.md)
 
 Runs a 5-whys root cause analysis when you ask for the "root cause" of a bug, incident, or failure. Instead of stopping at the first plausible technical cause, it produces an explicit why-chain — each link labeled VERIFIED (with cited evidence) or ASSUMED (with the concrete check to run) — and keeps digging until it reaches a process or design gap that, if fixed, prevents the whole class of failure. Ends with a root-level fix, a symptom-level mitigation, and a confidence summary.

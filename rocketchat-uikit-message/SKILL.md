@@ -17,7 +17,10 @@ Everything else (structure, wording, which blocks) is your call.
 ## Workflow
 
 1. **Write the content first**, as plain facts: what happened, the evidence, the impact, what's next. Mark what is verified and what is not. The blocks only present it.
-2. **Pick blocks for each part** from [blocks.md](blocks.md). Use the richest block that fits the shape of the data: a comparison is a `data_table`, numbers over categories a `data_visualization`, a few headline points a `layout` of `card`s, next steps a `plan`, long detail a collapsible `container`. Start from [examples/release-status.json](examples/release-status.json).
+2. **Pick blocks for each part** from [blocks.md](blocks.md). Use the richest block that fits the shape of the data: a comparison is a `data_table`, numbers over categories a `data_visualization`, a few headline points a `layout` of `card`s, next steps a `plan`, long detail a collapsible `container`. Start from [examples/release-status.json](examples/release-status.json), which renders like this:
+
+   ![The example message rendered in the Rocket.Chat web client](images/release-status.png)
+
 3. **Check the limits** in blocks.md: the server rejects some violations (`Invalid blocks: <path> ...`) but accepts others and renders them wrong, so the preview is the real check.
 4. **Write the blocks to a JSON file** (an array). Write `--text` too: it is the plain message text that notifications, search, mobile previews and older clients show. Make it a one-line title, without sensitive details.
 5. **Dry run**, then **preview to the user's own DM**:
